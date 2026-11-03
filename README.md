@@ -41,3 +41,7 @@ International Moon Day is coordinated through a decentralized network of global 
 
 <h2>Canadian Lunar Rover Fleet </h2>
 https://www.asc-csa.gc.ca/eng/rovers/rover-fleet/
+
+Harold's Ideas
+https://www.twitch.tv/videos/2918111050?t=01h26m22s
+
