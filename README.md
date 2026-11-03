@@ -37,4 +37,7 @@ International Moon Day is coordinated through a decentralized network of global 
 * **The MVA Global Network:** The Moon Village Association coordinates dedicated national coordinators in dozens of countries, facilitating youth hackathons, space law moots, and crowd-sourced design competitions focused on creating sustainable lunar habits.
 * **Digital Advocacy & Open Science:** Educational toolkits, open-access space engineering research papers, and citizen science datasets are shared globally online to lower the barrier of entry for aspiring space professionals worldwide.
 
+<hr><hr>
 
+<h2>Canadian Lunar Rover Fleet </h2>
+https://www.asc-csa.gc.ca/eng/rovers/rover-fleet/
