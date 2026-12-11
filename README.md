@@ -1,5 +1,68 @@
 # MoonDayBot
 
+A Python Discord bot for learning about International Moon Day and Canadian lunar rover operations.
+
+## Features
+
+- `/moon-day` - Displays the history and goals of International Moon Day.
+- `/rover` - Explains Canadian lunar rover architecture and ground-control software.
+- `/quiz` - Starts a random four-choice lunar trivia question.
+
+## Setup
+
+1. Create an application and bot at the [Discord Developer Portal](https://discord.com/developers/applications).
+2. Enable the `bot` scope and grant:
+   - `Send Messages`
+   - `Use Slash Commands`
+3. Invite the bot to a test server.
+4. Install Python dependencies:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+5. Configure the token:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Replace `DISCORD_BOT_TOKEN` in `.env` with your Discord bot token.
+
+6. Run the bot:
+
+```powershell
+python -m dotenv run -- python moon_day_bot.py
+```
+
+The `python-dotenv` package is not currently included; PowerShell users can set the environment variable directly:
+
+```powershell
+$env:DISCORD_BOT_TOKEN = "your-token"
+python moon_day_bot.py
+```
+
+## Project knowledge
+
+Reusable bot content lives in `knowledge/`:
+
+- `moon_day.json`
+- `rovers.json`
+- `quiz.json`
+
+## Mock mission-control demo
+
+Run a fully local simulation of rover telemetry, signal delay, hazard mapping, and command interleaving:
+
+```powershell
+python mock_mission_control.py --distance 5 --commands 3 --delay 0 --seed 42
+```
+
+The demo uses no Discord, Twitch, network, or external API connections.
+
+
 <hr>
 <hr>
 

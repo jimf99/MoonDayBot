@@ -1,0 +1,26 @@
+[
+  {
+    "question": "On which date is International Moon Day observed?",
+    "options": ["July 20", "June 20", "August 4", "September 12"],
+    "answer": "July 20",
+    "fact": "July 20 marks the Apollo 11 lunar landing in 1969."
+  },
+  {
+    "question": "Which lunar region receives particular attention for permanently shadowed craters?",
+    "options": ["Sea of Tranquility", "Lunar South Pole", "Ocean of Storms", "Far side equator"],
+    "answer": "Lunar South Pole",
+    "fact": "The South Pole contains permanently shadowed areas that may hold water ice."
+  },
+  {
+    "question": "Why do lunar rover operators use short, interleaved commands?",
+    "options": ["There is no gravity", "Moon missions use no computers", "Earth-Moon communications have significant delays", "Lunar rovers are always remote-controlled"],
+    "answer": "Earth-Moon communications have significant delays",
+    "fact": "Semi-autonomous onboard navigation keeps rovers safe between command updates."
+  },
+  {
+    "question": "What does a rover hazard map commonly use to communicate risk?",
+    "options": ["Color-coded terrain areas", "A spoken countdown", "Only text messages", "A compass dial"],
+    "answer": "Color-coded terrain areas",
+    "fact": "Green, yellow, and red commonly indicate safe, cautious, and high-risk terrain."
+  }
+]

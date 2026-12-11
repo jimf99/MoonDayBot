@@ -1,0 +1,21 @@
+{
+  "title": "Canadian Lunar Rovers",
+  "summary": "Canadian lunar rover operations are controlled from Earth through mission-control software, specialized hand controllers, and semi-autonomous onboard systems.",
+  "architecture": [
+    "Lunar rovers use flight computers, embedded processors, and motor controllers for onboard operations.",
+    "Semi-autonomous navigation relies on lidar, cameras, and onboard planning because Earth-Moon communication is delayed.",
+    "Ground consoles use multiple displays, hand controllers, and physical emergency-switch panels."
+  ],
+  "software": [
+    "Mission-control interfaces can run through secure web applications.",
+    "Operators plan paths and command short stretches rather than driving in real time.",
+    "Telemetry is timestamped and maps are color-coded for terrain hazard.",
+    "Predictive models show a \"ghost\" rover position while commands travel to the Moon."
+  ],
+  "examples": [
+    "LELR",
+    "Lunar Utility Rover"
+  ],
+  "source": "https://www.asc-csa.gc.ca/eng/rovers/rover-fleet/"
+}
+
